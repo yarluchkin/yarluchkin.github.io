@@ -43,9 +43,12 @@ My audience lives in Telegram, so the product lives there too: a Mini App and a 
 - **Honest condition.** The model judges condition from the photo. If the person says “like new” and the photo shows wear, the app says so instead of quietly raising the price.
 - **Listing in one tap.** The app writes a title and description that fit the classifieds limits. The rule is “nothing invented”: if the person didn’t mention a charger, the text doesn’t promise one. If the stated defects are worse than the estimate assumed, the price updates.
 - **A reason to share.** A good find becomes a card with a tier, from *common item* to *treasure*. I drew the mascot for each tier. The card goes to any chat with one tap and brings friends back with a referral code.
+- **Light and dark.** The app takes Telegram’s theme, so it looks native in both. Colours are tokens with a value for each theme, and the header bar takes the page colour so there is no seam at the top.
 - **Neutral by design.** The app names no marketplace and pushes no one to a particular platform: the price is the person’s, where to sell is their call.
 
 ![Home: the camera frame comes first, recent scans below]({{ '/assets/img/stashboy/home.webp' | relative_url }}) ![Estimate: a range instead of one number, and one clarifying question]({{ '/assets/img/stashboy/result.webp' | relative_url }}) ![Listing: title and description ready to copy]({{ '/assets/img/stashboy/listing.webp' | relative_url }})
+
+![Dark theme: the same screens follow Telegram’s theme]({{ '/assets/img/stashboy/dark.webp' | relative_url }})
 
 ![Share cards: the tier depends on the price within the category]({{ '/assets/img/stashboy/cards.webp' | relative_url }})
 
