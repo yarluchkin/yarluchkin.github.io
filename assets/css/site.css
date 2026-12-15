@@ -310,6 +310,8 @@ html:lang(ja) .stat__value { font-size: clamp(1.625rem, 2.8vw, 2.75rem); letter-
 .cs__body > figure, .cs__body > .pair, .cs__body > p:has(> img) { max-width: 60rem; margin-bottom: clamp(1.75rem, 3vw, 2.75rem); }
 .cs__body figure { min-width: 0; }
 .cs__body img { width: auto; max-width: 100%; background: var(--plate); cursor: zoom-in; outline: 1px solid var(--img-edge); outline-offset: -1px; }
+/* A lone phone screen, marked {: .tall} in the case file, stays phone-sized instead of filling the column */
+.cs__body figure:has(> img.tall) { max-width: 20rem; }
 .cs__body figcaption { font: 400 .75rem/1.4 var(--mono); color: var(--ink-2); margin-top: .5rem; }
 .pair { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: clamp(.75rem, 1.5vw, 1.25rem); align-items: start; }
 

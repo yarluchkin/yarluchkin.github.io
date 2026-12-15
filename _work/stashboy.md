@@ -6,7 +6,7 @@ order: 1.5
 state: now
 work: "Telegram Mini App that prices used items from a photo"
 period: "2026–now"
-scale: "≈ $0.015 per scan"
+scale: "Designed and built solo"
 role: "Solo: product, UX, UI"
 lede: "My own product. Take a photo of something you own, and a Telegram Mini App tells you what it sells for second-hand, writes the listing and turns a good find into a card to share."
 cover: "/assets/img/stashboy/cover.webp"
@@ -38,10 +38,10 @@ My audience lives in Telegram, so the product lives there too: a Mini App and a 
 
 ## What I did
 
-- **One photo, one answer.** The whole first screen is a camera frame. The answer is a range, not a single number: *sell fast*, *typical* and *if you’re not in a hurry*, plus the price abroad in US dollars.
-- **One question instead of a form.** When the photo is not enough, the app asks the one thing that changes the price most, such as the size on the tag. Corrections are free but limited to three per item.
-- **Honest condition.** The model judges condition from the photo. If the person says “like new” and the photo shows wear, the app says so instead of quietly raising the price.
-- **Listing in one tap.** The app writes a title and description that fit the classifieds limits. The rule is “nothing invented”: if the person didn’t mention a charger, the text doesn’t promise one. If the stated defects are worse than the estimate assumed, the price updates.
+- **One photo, one answer.** The whole first screen is a camera frame. The answer is a range: *sell fast*, *typical* and *if you’re not in a hurry*, plus the price abroad in US dollars.
+- **One clarifying question.** When the photo is not enough, the app asks the one thing that changes the price most, such as the size on the tag. Corrections are free but limited to three per item.
+- **Honest condition.** The model judges condition from the photo. If the person says “like new” and the photo shows wear, the app points out the wear and keeps the price.
+- **Listing in one tap.** A title and description that fit the classifieds limits and invent nothing. More on that below.
 - **A reason to share.** A good find becomes a card with a tier, from *common item* to *treasure*. I drew the mascot for each tier. The card goes to any chat with one tap and brings friends back with a referral code.
 - **Light and dark.** The app takes Telegram’s theme, so it looks native in both. Colours are tokens with a value for each theme, and the header bar takes the page colour so there is no seam at the top.
 - **Neutral by design.** The app names no marketplace and pushes no one to a particular platform: the price is the person’s, where to sell is their call.
@@ -59,11 +59,11 @@ A price the model guesses is easy to make and hard to trust, so every estimate r
 - **Local market.** The app searches current classifieds for the exact model and builds the range from what it finds. When nothing is found, it falls back to the model’s estimate and treats it as a guess.
 - **Abroad, through the eBay API.** I connected the eBay Browse API: the app asks for used, fixed-price listings of the same item, drops accessories and “for parts” offers and keeps the low, median and high price. One request takes about a second and returns 40–50 listings for a popular item. Only these three numbers are stored, never the listings themselves, which also kept the eBay data compliance simple.
 - **New, used and for parts are different markets.** Each gets its own price basis, so a broken phone is not priced against working ones.
-- **Condition and completeness change the price, not the search.** “Fair” is 0.8 of the basis, “poor” is 0.5. A missing earbud is 0.4 of a full set, measured against what a typical listing includes: a missing cable doesn’t count, a missing earbud does. The screen shows a short line explaining the adjustment.
+- **Condition and completeness adjust the price.** “Fair” is 0.8 of the basis, “poor” is 0.5. A missing earbud is 0.4 of a full set, measured against what a typical listing includes: a missing cable doesn’t count, a missing earbud does. The screen shows a short line explaining the adjustment.
 
 ## A listing that doesn’t lie
 
-- **Written from the estimate, not from scratch.** The title and description use what the app already knows about the item and what the person added: size, kit, defects. Fields left empty stay out of the text.
+- **Built on the estimate.** Nothing invented: if the person didn’t mention a charger, the text doesn’t promise one. The title and description use what the app already knows about the item and what the person added: size, kit, defects. Fields left empty stay out of the text.
 - **Limits of real classifieds.** The title fits 50 characters, the description is plain text ready to paste. Condition, brand and colour are left to the platform’s own dropdowns, and the app says so.
 - **Price follows the truth.** If the defects or a missing part in the listing are worse than what the estimate assumed, the app offers to update the price before the person posts.
 - **Cheap to use.** One generation per item, edits save automatically and cost nothing, and a listing costs about $0.0005.
@@ -76,14 +76,14 @@ Not every photo is something to sell. The app recognises six reasons to say no a
 
 I treated cost as a design constraint, the same as screen space.
 
-- **Model choice by test, not by name.** I ran 8 items with known prices through several models. One cheap model missed brands. A free tier kept failing under load. Gemini Flash-Lite got the brands right in 7–11 seconds and won.
+- **Model chosen by test.** I ran 8 items with known prices through several models. One cheap model missed brands. A free tier kept failing under load. Gemini Flash-Lite got the brands right in 7–11 seconds and won.
 - **Search I can afford.** A general web search tool cost about $0.06 per scan. I replaced it with an index search limited to classifieds, which brought the whole scan to about $0.015.
 - **Corrections without a new AI call.** The price basis for an item is fixed for 6 hours. A correction only applies a condition factor, so it costs a fraction of a cent.
 - **Free data where possible.** The eBay API costs nothing, so the price abroad adds nothing to a scan.
 
 ## Money and growth
 
-![Scans: three packs for Telegram Stars and an invite link]({{ '/assets/img/stashboy/buy.webp' | relative_url }})
+![Scans: three packs for Telegram Stars and an invite link]({{ '/assets/img/stashboy/buy.webp' | relative_url }}){: .tall}
 
 - **3 free scans, then packs.** Packs of 10, 30 and 100 scans for Telegram Stars, cheaper per scan in bigger packs. Corrections and listings never cost a scan. A scan that fails for technical reasons is returned automatically.
 - **Referrals.** A friend who comes by your link and makes a first estimate gives you both two scans. Codes are random, so a link doesn’t reveal who sent it.
