@@ -2,7 +2,7 @@
 title: "Otter Cove: a cozy game built for coming back"
 name: "Otter Cove"
 kind: concept
-order: 6.5
+order: 5.5
 state: shipped
 work: "Cozy fishing game, from idea to a build anyone can play"
 period: "2026"
