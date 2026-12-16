@@ -84,6 +84,7 @@ outcome_note: "Необязательная оговорка про цифры"
 | `cta-email-footer` | адрес почты в подвале |
 | `cta-copy-email` | «Copy address» в подвале |
 | `cta-linkedin` | LinkedIn в подвале |
+| `cta-play-otter-cove` | «Play» в кейсе Otter Cove, ссылка на игру на itch.io |
 | `cta-cv` | ссылка на резюме |
 | `cta-write-game-over` | «Write to me» после партии в игре |
 | `cta-write-records` | «Write to me» в таблице рекордов |

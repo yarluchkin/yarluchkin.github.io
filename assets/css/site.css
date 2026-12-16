@@ -313,6 +313,13 @@ html:lang(ja) .stat__value { font-size: clamp(1.625rem, 2.8vw, 2.75rem); letter-
 /* A lone phone screen, marked {: .tall} in the case file, stays phone-sized instead of filling the column */
 .cs__body figure:has(> img.tall) { max-width: 20rem; }
 .cs__body figcaption { font: 400 .75rem/1.4 var(--mono); color: var(--ink-2); margin-top: .5rem; }
+/* Links in case text are underlined; a button link (the game case) keeps its button look */
+.cs__body a:not(.btn) { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+/* Tables in case text, e.g. the Otter Cove milestones */
+.cs__body > table { border-collapse: collapse; width: 100%; max-width: 32rem; margin-bottom: 2.75rem; font-size: 1rem; }
+.cs__body th, .cs__body td { text-align: left; padding: .6rem 1.5rem .6rem 0; border-bottom: 1px solid var(--line); font-weight: 350; }
+.cs__body th { font: 400 .75rem/1.4 var(--mono); color: var(--ink-2); }
+.cs__body th:last-child, .cs__body td:last-child { text-align: right; padding-right: 0; font-variant-numeric: tabular-nums; }
 .pair { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: clamp(.75rem, 1.5vw, 1.25rem); align-items: start; }
 
 .next { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 8fr) auto; gap: 1rem clamp(1.5rem, 3vw, 3rem); align-items: baseline; margin: clamp(3rem, 8vh, 6rem) var(--gutter) 0; padding: 1rem 0 clamp(3rem, 7vh, 5rem); border-top: 1px solid var(--ink); }

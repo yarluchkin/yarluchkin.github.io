@@ -24,7 +24,7 @@ outcomes:
 outcome_note: "No public launch yet, so there are no player numbers. Hours are simulated play time."
 ---
 
-[Play Otter Cove in the browser on itch.io](https://ceoofdesign.itch.io/otter-cove)
+[Play Otter Cove in the browser](https://ceoofdesign.itch.io/otter-cove){: .btn .btn--main data-goatcounter-click="cta-play-otter-cove" data-goatcounter-title="Play Otter Cove"}
 
 ## Context
 

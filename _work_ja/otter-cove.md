@@ -19,7 +19,7 @@ outcomes:
 outcome_note: "まだ一般公開していないため、プレイヤー数のデータはありません。時間はシミュレーション上のプレイ時間です。"
 ---
 
-[itch.ioでOtter Coveをブラウザで遊ぶ](https://ceoofdesign.itch.io/otter-cove)
+[ブラウザでOtter Coveを遊ぶ](https://ceoofdesign.itch.io/otter-cove){: .btn .btn--main data-goatcounter-click="cta-play-otter-cove" data-goatcounter-title="Play Otter Cove"}
 
 ## 背景
 
