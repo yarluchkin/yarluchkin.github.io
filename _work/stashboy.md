@@ -1,8 +1,8 @@
 ---
 title: "Stashboy: what is this thing worth?"
 name: "Stashboy"
-kind: product
-order: 1.5
+kind: concept
+order: 5.2
 state: now
 work: "Telegram Mini App that prices used items from a photo"
 period: "2026–now"
